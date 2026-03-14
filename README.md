@@ -16,6 +16,14 @@ A collection of battle-hardened tools for PostgreSQL DBAs — covering WAL monit
 | [`health-dashboard/db_health_dashboard.sh`](health-dashboard/) | Shell+HTML | Generates a self-contained HTML health dashboard |
 | [`patch-readiness/patch_readiness.sh`](patch-readiness/) | Shell | Pre-patch checklist — 10 checks, clear READY/NOT READY verdict |
 | [`version-inventory/pg_version_inventory.sh`](version-inventory/) | Shell | Scans a fleet of hosts, outputs version/role/uptime CSV |
+| [`pgbouncer-monitor/pgbouncer_monitor.sh`](pgbouncer-monitor/) | Shell | pgBouncer pool utilization, wait queues, per-database stats |
+| [`replication-lag-alerter/replication_lag_alerter.sh`](replication-lag-alerter/) | Shell | Primary/standby lag monitoring with configurable thresholds |
+| [`bloat-calculator/bloat_calculator.sql`](bloat-calculator/) | SQL | Table and index bloat estimates with VACUUM/REINDEX guidance |
+| [`backup-verifier/backup_verifier.sh`](backup-verifier/) | Shell | Backup age, size sanity, WAL continuity, archiver health check |
+| [`idle-connection-killer/kill_idle_connections.sh`](idle-connection-killer/) | Shell | Safe idle connection terminator with dry-run mode and whitelist |
+| [`size-growth-tracker/size_growth_tracker.sql`](size-growth-tracker/) | SQL | Database, table, index, TOAST sizes and write activity signals |
+| [`index-recommender/index_recommender.sql`](index-recommender/) | SQL | Unused, duplicate, low-efficiency indexes + DROP statements |
+| [`hba-auditor/hba_auditor.sh`](hba-auditor/) | Shell | pg_hba.conf security audit with scoring and risk flags |
 
 ---
 
